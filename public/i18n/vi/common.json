@@ -1,0 +1,4 @@
+{
+  "welcome": "Chào {{name}}, chào mừng trở lại!",
+  "today": "Hôm nay {{date, uppercase}}"
+}

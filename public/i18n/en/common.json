@@ -1,0 +1,4 @@
+{
+  "welcome": "Hello {{name}}, welcome back!",
+  "today": "Today is {{date, uppercase}}"
+}
